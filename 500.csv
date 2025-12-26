@@ -1,0 +1,505 @@
+Basic Motion,h,Move cursor left one character
+Basic Motion,l,Move cursor right one character
+Basic Motion,j,Move cursor down one line
+Basic Motion,k,Move cursor up one line
+Basic Motion,0,Move cursor to the beginning of the line (column 0)
+Basic Motion,^,Move cursor to the first non-blank character of the line
+Basic Motion,$,Move cursor to the end of the line
+Basic Motion,g_,Move cursor to the last non-blank character of the line
+Basic Motion,w,Move cursor forward to the start of the next word
+Basic Motion,W,Move cursor forward to the start of the next WORD (space-separated)
+Basic Motion,b,Move cursor backward to the start of the previous word
+Basic Motion,B,Move cursor backward to the start of the previous WORD (space-separated)
+Basic Motion,e,Move cursor forward to the end of the current word
+Basic Motion,E,Move cursor forward to the end of the current WORD (space-separated)
+Basic Motion,ge,Move cursor backward to the end of the previous word
+Basic Motion,gE,Move cursor backward to the end of the previous WORD (space-separated)
+Basic Motion,gg,Go to the first line of the file
+Basic Motion,G,Go to the last line of the file
+Basic Motion,5G,Go to line 5 (replace 5 with any number)
+Basic Motion,:5,Go to line 5 (Ex command)
+Basic Motion,H,Move cursor to the top of the screen (High)
+Basic Motion,M,Move cursor to the middle of the screen (Middle)
+Basic Motion,L,Move cursor to the bottom of the screen (Low)
+Basic Motion,f{char},Find next occurrence of {char} on the current line
+Basic Motion,F{char},Find previous occurrence of {char} on the current line
+Basic Motion,t{char},Move cursor *to* just before the next occurrence of {char}
+Basic Motion,T{char},Move cursor *to* just after the previous occurrence of {char}
+Basic Motion,;,"Repeat the last f, F, t, or T command"
+Basic Motion,",","Repeat the last f, F, t, or T command in the reverse direction"
+Basic Motion,%,Jump to matching parenthesis, bracket, or brace
+Basic Motion,(,Jump to previous sentence
+Basic Motion,),Jump to next sentence
+Basic Motion,{,Jump to previous paragraph
+Basic Motion,},Jump to next paragraph
+Basic Motion,[[,Jump to previous function or block
+Basic Motion,]],Jump to next function or block
+Basic Motion,gj,Move down one *display* line (for wrapped text)
+Basic Motion,gk,Move up one *display* line (for wrapped text)
+Basic Motion,g0,Move to the beginning of the *display* line
+Basic Motion,g^,Move to the first non-blank char of the *display* line
+Basic Motion,g$,Move to the end of the *display* line
+Scrolling,CTRL-F,Scroll forward one full screen
+Scrolling,CTRL-B,Scroll backward one full screen
+Scrolling,CTRL-D,Scroll down (forward) half a screen
+Scrolling,CTRL-U,Scroll up (backward) half a screen
+Scrolling,CTRL-E,Scroll down one line
+Scrolling,CTRL-Y,Scroll up one line
+Scrolling,zz,Center the current line on the screen
+Scrolling,zt,Move current line to the top of the screen
+Scrolling,zb,Move current line to the bottom of the screen
+Entering Insert Mode,i,Enter Insert mode before the cursor
+Entering Insert Mode,I,Enter Insert mode at the beginning of the line
+Entering Insert Mode,a,Enter Insert mode after the cursor
+Entering Insert Mode,A,Enter Insert mode at the end of the line
+Entering Insert Mode,o,Open a new line below the current one and enter Insert mode
+Entering Insert Mode,O,Open a new line above the current one and enter Insert mode
+Entering Insert Mode,s,Substitute (delete) the character under the cursor and enter Insert mode
+Entering Insert Mode,S,Substitute (delete) the entire current line and enter Insert mode (same as cc)
+Insert Mode Commands,CTRL-H,Delete the previous character (like backspace)
+Insert Mode Commands,CTRL-W,Delete the previous word
+Insert Mode Commands,CTRL-U,Delete from the cursor to the start of the line
+Insert Mode Commands,CTRL-T,Indent the current line (add shiftwidth)
+Insert Mode Commands,CTRL-D,Un-indent the current line (remove shiftwidth)
+Insert Mode Commands,CTRL-O,"Execute a single Normal mode command, then return to Insert mode"
+Insert Mode Commands,CTRL-P,Autocomplete word (previous match)
+Insert Mode Commands,CTRL-N,Autocomplete word (next match)
+Insert Mode Commands,CTRL-X CTRL-F,Autocomplete file path
+Insert Mode Commands,CTRL-X CTRL-L,Autocomplete whole line
+Insert Mode Commands,CTRL-V {char},Insert a special character literally (e.g., CTRL-V <Tab>)
+Insert Mode Commands,<Esc>,Exit Insert mode and return to Normal mode
+Insert Mode Commands,CTRL-[,Exit Insert mode (canonical alternative to <Esc>)
+Editing in Normal Mode (Operators),d,Delete operator
+Editing in Normal Mode (Operators),c,"Change operator (delete, then enter Insert mode)"
+Editing in Normal Mode (Operators),y,Yank operator (copy)
+Editing in Normal Mode (Operators),>,Indent operator
+Editing in Normal Mode (Operators),<,Un-indent operator
+Editing in Normal Mode (Operators),gU,Operator to make text uppercase
+Editing in Normal Mode (Operators),gu,Operator to make text lowercase
+Editing in Normal Mode (Operators),g~,Operator to swap case
+Editing in Normal Mode (Operators),=,Auto-indent operator
+Editing in Normal Mode (Operators),!,Filter operator (send text to external command)
+Editing in Normal Mode (Operators),r{char},Replace the character under the cursor with {char}
+Editing in Normal Mode (Operators),R,Enter Replace mode (overwrite characters)
+Editing in Normal Mode (Operators),x,Delete the character under the cursor (shorthand for dl)
+Editing in Normal Mode (Operators),X,Delete the character before the cursor (shorthand for dh)
+Editing in Normal Mode (Operators),p,Paste *after* the cursor (from default register)
+Editing in Normal Mode (Operators),P,Paste *before* the cursor (from default register)
+Editing in Normal Mode (Operators),gp,Paste *after* the cursor and move cursor to end of pasted text
+Editing in Normal Mode (Operators),gP,Paste *before* the cursor and move cursor to end of pasted text
+Editing in Normal Mode (Operators),J,Join the current line with the next line (adds a space)
+Editing in Normal Mode (Operators),gJ,Join the current line with the next line (no space)
+Editing in Normal Mode (Operators),u,Undo the last change
+Editing in Normal Mode (Operators),U,Undo all changes on the current line
+Editing in Normal Mode (Operators),CTRL-R,Redo the last undone change
+Editing in Normal Mode (Operators),.,Repeat the last change
+Editing in Normal Mode (Operators),~,Swap the case of the character under the cursor and move right
+Operator + Motion Combinations,dw,Delete from cursor to the start of the next word
+Operator + Motion Combinations,db,Delete from cursor to the start of the previous word
+Operator + Motion Combinations,de,Delete from cursor to the end of the current word
+Operator + Motion Combinations,d$,Delete from cursor to the end of the line
+Operator + Motion Combinations,d0,Delete from cursor to the beginning of the line
+Operator + Motion Combinations,d^,Delete from cursor to the first non-blank char of the line
+Operator + Motion Combinations,dd,Delete the current line
+Operator + Motion Combinations,D,Delete from cursor to the end of the line (shorthand for d$)
+Operator + Motion Combinations,cw,Change from cursor to the start of the next word
+Operator + Motion Combinations,cb,Change from cursor to the start of the previous word
+Operator + Motion Combinations,ce,Change from cursor to the end of the current word
+Operator + Motion Combinations,c$,Change from cursor to the end of the line
+Operator + Motion Combinations,c0,Change from cursor to the beginning of the line
+Operator + Motion Combinations,c^,Change from cursor to the first non-blank char of the line
+Operator + Motion Combinations,cc,Change the current line
+Operator + Motion Combinations,C,Change from cursor to the end of the line (shorthand for c$)
+Operator + Motion Combinations,yw,Yank (copy) from cursor to the start of the next word
+Operator + Motion Combinations,yb,Yank from cursor to the start of the previous word
+Operator + Motion Combinations,ye,Yank from cursor to the end of the current word
+Operator + Motion Combinations,y$,Yank from cursor to the end of the line
+Operator + Motion Combinations,y0,Yank from cursor to the beginning of the line
+Operator + Motion Combinations,y^,Yank from cursor to the first non-blank char of the line
+Operator + Motion Combinations,yy,Yank (copy) the current line
+Operator + Motion Combinations,Y,Yank (copy) the current line (shorthand for yy)
+Operator + Motion Combinations,dgg,Delete from current line to the top of the file
+Operator + Motion Combinations,dG,Delete from current line to the end of the file
+Operator + Motion Combinations,cgg,Change from current line to the top of the file
+Operator + Motion Combinations,cG,Change from current line to the end of the file
+Operator + Motion Combinations,ygg,Yank from current line to the top of the file
+Operator + Motion Combinations,yG,Yank from current line to the end of the file
+Operator + Motion Combinations,d/foo,Delete from cursor to next occurrence of 'foo'
+Operator + Motion Combinations,c/foo,Change from cursor to next occurrence of 'foo'
+Operator + Motion Combinations,y/foo,Yank from cursor to next occurrence of 'foo'
+Operator + Motion Combinations,dfx,Delete from cursor up to and including 'x' on the line
+Operator + Motion Combinations,dtx,Delete from cursor up to 'x' on the line
+Operator + Motion Combinations,cfx,Change from cursor up to and including 'x' on the line
+Operator + Motion Combinations,ctx,Change from cursor up to 'x' on the line
+Operator + Motion Combinations,yfx,Yank from cursor up to and including 'x' on the line
+Operator + Motion Combinations,ytx,Yank from cursor up to 'x' on the line
+Operator + Motion Combinations,>>,Indent the current line
+Operator + Motion Combinations,<<,Un-indent the current line
+Operator + Motion Combinations,>G,Indent from current line to the end of the file
+Operator + Motion Combinations,<G,Un-indent from current line to the end of the file
+Operator + Motion Combinations,=G,Auto-indent from current line to the end of the file
+Operator + Motion Combinations,gUe,Make text uppercase to the end of the word
+Operator + Motion Combinations,gU$,Make text uppercase to the end of the line
+Operator + Motion Combinations,gUw,Make text uppercase for one word
+Operator + Motion Combinations,gUU,Make the entire line uppercase
+Operator + Motion Combinations,gue,Make text lowercase to the end of the word
+Operator + Motion Combinations,gu$,Make text lowercase to the end of the line
+Operator + Motion Combinations,guw,Make text lowercase for one word
+Operator + Motion Combinations,guu,Make the entire line lowercase
+Operator + Motion Combinations,g~e,Swap case to the end of the word
+Operator + Motion Combinations,g~$,Swap case to the end of the line
+Operator + Motion Combinations,g~w,Swap case for one word
+Operator + Motion Combinations,g~~,Swap case for the entire line
+Operator + Motion Combinations,!G,Filter all lines from cursor to end of file through an external command
+Operator + Motion Combinations,!!{cmd},Filter the current line through external command {cmd}
+"Text Objects (used with d, c, y, v)",iw,"Inner Word (text object for word, excluding whitespace)"
+"Text Objects (used with d, c, y, v)",aw,"A Word (text object for word, including whitespace)"
+"Text Objects (used with d, c, y, v)",iW,"Inner WORD (text object for WORD, excluding whitespace)"
+"Text Objects (used with d, c, y, v)",aW,"A WORD (text object for WORD, including whitespace)"
+"Text Objects (used with d, c, y, v)",is,Inner Sentence
+"Text Objects (used with d, c, y, v)",as,A Sentence
+"Text Objects (used with d, c, y, v)",ip,Inner Paragraph
+"Text Objects (used with d, c, y, v)",ap,A Paragraph
+"Text Objects (used with d, c, y, v)","i""","Inner Double Quotes (content inside """")"
+"Text Objects (used with d, c, y, v)","a""","A Double Quotes (content + the """")"
+"Text Objects (used with d, c, y, v)",i',Inner Single Quotes (content inside '')
+"Text Objects (used with d, c, y, v)",a',A Single Quotes (content + the '')
+"Text Objects (used with d, c, y, v)",i`,Inner Backticks (content inside ``)
+"Text Objects (used with d, c, y, v)",a`,A Backticks (content + the ``)
+"Text Objects (used with d, c, y, v)",i(,Inner Parentheses (content inside ())
+"Text Objects (used with d, c, y, v)",a(,A Parentheses (content + the ())
+"Text Objects (used with d, c, y, v)",ib,"Inner Block (same as i(), short for 'inner block')"
+"Text Objects (used with d, c, y, v)",ab,"A Block (same as a(), short for 'a block')"
+"Text Objects (used with d, c, y, v)",i[,Inner Brackets (content inside [])
+"Text Objects (used with d, c, y, v)",a[,A Brackets (content + the [])
+"Text Objects (used with d, c, y, v)",i{,Inner Braces (content inside {})
+"Text Objects (used with d, c, y, v)",a{,A Braces (content + the {})
+"Text Objects (used with d, c, y, v)",iB,"Inner Block (same as i{, short for 'inner Braces')"
+"Text Objects (used with d, c, y, v)",aB,"A Block (same as a{, short for 'a Braces')"
+"Text Objects (used with d, c, y, v)",i<,Inner Angle Brackets (content inside <>)
+"Text Objects (used with d, c, y, v)",a<,A Angle Brackets (content + the <>)
+"Text Objects (used with d, c, y, v)",it,Inner Tag (content inside an HTML/XML tag)
+"Text Objects (used with d, c, y, v)",at,A Tag (content + the tag)
+Text Object Combinations (Examples),diw,Delete inner word (cursor can be anywhere in word)
+Text Object Combinations (Examples),daw,Delete a word (deletes word and one space)
+Text Object Combinations (Examples),ciw,Change inner word
+Text Object Combinations (Examples),caw,Change a word
+Text Object Combinations (Examples),yiw,Yank inner word
+Text Object Combinations (Examples),yaw,Yank a word
+Text Object Combinations (Examples),viw,Visually select inner word
+Text Object Combinations (Examples),vaw,Visually select a word
+Text Object Combinations (Examples),"di""",Delete inside double quotes
+Text Object Combinations (Examples),"da""",Delete a double-quoted string (including quotes)
+Text Object Combinations (Examples),"ci""",Change inside double quotes
+Text Object Combinations (Examples),"ca""",Change a double-quoted string
+Text Object Combinations (Examples),"yi""",Yank inside double quotes
+Text Object Combinations (Examples),"ya""",Yank a double-quoted string
+Text Object Combinations (Examples),di(,Delete inside parentheses
+Text Object Combinations (Examples),da(,Delete a parenthesized block (including parentheses)
+Text Object Combinations (Examples),ci(,Change inside parentheses
+Text Object Combinations (Examples),ca(,Change a parenthesized block
+Text Object Combinations (Examples),yi(,Yank inside parentheses
+Text Object Combinations (Examples),ya(,Yank a parenthesized block
+Text Object Combinations (Examples),dib,Delete inside block ()
+Text Object Combinations (Examples),dab,Delete a block ()
+Text Object Combinations (Examples),di[,Delete inside brackets
+Text Object Combinations (Examples),da[,Delete a bracketed block
+Text Object Combinations (Examples),ci[,Change inside brackets
+Text Object Combinations (Examples),di{,Delete inside braces
+Text Object Combinations (Examples),da{,Delete a brace block
+Text Object Combinations (Examples),ci{,Change inside braces
+Text Object Combinations (Examples),ca{,Change a brace block
+Text Object Combinations (Examples),diB,Delete inside Brace block {}
+Text Object Combinations (Examples),daB,Delete a Brace block {}
+Text Object Combinations (Examples),dit,Delete inner tag (HTML/XML)
+Text Object Combinations (Examples),dat,Delete a tag (HTML/XML)
+Text Object Combinations (Examples),cit,Change inner tag
+Text Object Combinations (Examples),cat,Change a tag
+Text Object Combinations (Examples),dip,Delete inner paragraph
+Text Object Combinations (Examples),dap,Delete a paragraph
+Text Object Combinations (Examples),cip,Change inner paragraph
+Text Object Combinations (Examples),cap,Change a paragraph
+Text Object Combinations (Examples),dis,Delete inner sentence
+Text Object Combinations (Examples),das,Delete a sentence
+Text Object Combinations (Examples),cis,Change inner sentence
+Text Object Combinations (Examples),cas,Change a sentence
+Visual Mode (Entering),v,Enter Visual mode (character-wise)
+Visual Mode (Entering),V,Enter Visual mode (line-wise)
+Visual Mode (Entering),CTRL-V,Enter Visual Block mode (column-wise)
+Visual Mode (Entering),gv,Reselect the last visual selection
+Visual Mode (Entering),viw,Visually select inner word
+Visual Mode (Entering),vas,Visually select a sentence
+Visual Mode (Entering),vap,Visually select a paragraph
+Visual Mode (Entering),vib,Visually select inner block ()
+Visual Mode (Entering),viB,Visually select inner Brace block {}
+Visual Mode (Entering),vit,Visually select inner tag block
+"Visual Mode (Commands *in* Visual Mode)",o,Go to Other end of the visual selection
+"Visual Mode (Commands *in* Visual Mode)",O,Go to other end of visual selection (block mode)
+"Visual Mode (Commands *in* Visual Mode)",d,Delete the selected text
+"Visual Mode (Commands *in* Visual Mode)",c,Change the selected text
+"Visual Mode (Commands *in* Visual Mode)",y,Yank (copy) the selected text
+"Visual Mode (Commands *in* Visual Mode)",J,Join all selected lines (adds spaces)
+"Visual Mode (Commands *in* Visual Mode)",gJ,Join all selected lines (no spaces)
+"Visual Mode (Commands *in* Visual Mode)",>,Indent the selected lines
+"Visual Mode (Commands *in* Visual Mode)",<,Un-indent the selected lines
+"Visual Mode (Commands *in* Visual Mode)",u,Make selected text lowercase
+"Visual Mode (Commands *in* Visual Mode)",U,Make selected text uppercase
+"Visual Mode (Commands *in* Visual Mode)",~,Swap case of selected text
+"Visual Mode (Commands *in* Visual Mode)",=,Auto-indent the selected lines
+"Visual Mode (Commands *in* Visual Mode)",r{char},Replace every selected character with {char}
+"Visual Mode (Commands *in* Visual Mode)",:,"Enter Ex command mode for the selected range (shows :'<,'>)"
+"Visual Mode (Commands *in* Visual Mode)",!{cmd},Filter selected lines through external command {cmd}
+"Visual Mode (Commands *in* Visual Mode)",I,b(In Block Mode) Enter Insert mode at the beginning of *each* selected line
+"Visual Mode (Commands *in* Visual Mode)",A,(In Block Mode) Enter Insert mode at the end of *each* selected line
+"Visual Mode (Commands *in* Visual Mode)",s,b(In Block Mode) Delete the block and enter Insert mode (same as c)
+"Visual Mode (Commands *in* Visual Mode)",C,b(In Block Mode) Delete the block from cursor to end of lines and enter Insert mode
+Search & Replace,/pattern,Search forward for 'pattern'
+Search & Replace,?pattern,Search backward for 'pattern'
+Search & Replace,n,Repeat last search in the same direction
+Search & Replace,N,Repeat last search in the opposite direction
+Search & Replace,*,Search forward for the whole word under the cursor
+Search & Replace,#,Search backward for the whole word under the cursor
+Search & Replace,g*,Search forward for the partial word under the cursor
+Search & Replace,g#,Search backward for the partial word under the cursor
+Search & Replace,:s/old/new/,Replace first 'old' with 'new' on the current line
+Search & Replace,:s/old/new/g,Replace all 'old' with 'new' on the current line
+Search & Replace,:s/old/new/i,Replace 'old' with 'new' on current line (case-insensitive)
+Search & Replace,:s/old/new/c,Replace 'old' with 'new' on current line (with confirmation)
+Search & Replace,:%s/old/new/g,Replace all 'old' with 'new' in the entire file
+Search & Replace,:%s/old/new/gc,"Replace all 'old' with 'new' in the file, with confirmation"
+Search & Replace,:'a,'bs/old/new/g,Replace all 'old' with 'new' between marks 'a' and 'b'
+Search & Replace,:.,+5s/old/new/g,Replace all 'old' with 'new' from current line to 5 lines down
+Search & Replace,:g/pattern/s/old/new/g,Run a substitution on all lines that match 'pattern'
+Search & Replace,:v/pattern/s/old/new/g,Run a substitution on all lines that *do not* match 'pattern'
+Search & Replace,:noh,Clear search highlighting (no highlight)
+Marks and Jumps,m{a-z},Set mark {a-z} at cursor position (local to file)
+Marks and Jumps,m{A-Z},Set mark {A-Z} at cursor position (global, across files)
+Marks and Jumps,'{a-z},Jump to the *line* of mark {a-z} (first non-blank char)
+Marks and Jumps,`{a-z}`,Jump to the *exact position* (line and column) of mark {a-z}
+Marks and Jumps,'{A-Z},Jump to the *line* of global mark {A-Z}
+Marks and Jumps,`{A-Z}`,Jump to the *exact position* of global mark {A-Z}
+Marks and Jumps,'',Jump to the *line* of the last jump
+Marks and Jumps,``,Jump to the *exact position* of the last jump
+Marks and Jumps,'.,Jump to the *line* of the last edit
+Marks and Jumps,`.,Jump to the *exact position* of the last edit
+Marks and Jumps,gi,Jump to the *exact position* of the last insert and enter insert mode
+Marks and Jumps,:marks,List all current marks
+Marks and Jumps,CTRL-O,Go to older position in the jump list (go 'back')
+Marks and Jumps,CTRL-I,Go to newer position in the jump list (go 'forward')
+Marks and Jumps,:jumps,List all positions in the jump list
+Marks and Jumps,CTRL-],Jump to the definition of the tag under the cursor (uses tags file)
+Marks and Jumps,CTRL-T,Jump back from a tag definition
+Registers,"""{register}y","Yank into a specific {register} (e.g., ""ayy)"
+Registers,"""{register}d","Delete into a specific {register} (e.g., ""add)"
+Registers,"""{register}p","Paste from a specific {register} (e.g., ""ap)"
+Registers,"""{register}P","Paste before from a specific {register} (e.g., ""aP)"
+Registers,"""Ayy",Append the current line to register 'a' (use uppercase letter)
+Registers,"""Add",Append-delete the current line to register 'a'
+Registers,:reg,Display the contents of all registers
+Registers,:reg {register},Display the contents of a specific {register}
+Registers,""""""","The unnamed register (default for y, d, p)"
+Registers,"""0","The yank register (holds the last yank, not overwritten by delete)"
+Registers,"""1-9","The numbered registers (hold last 9 deletes, 1 is newest)"
+Registers,"""a-z",The named registers (user-controlled)
+Registers,"""A-Z",The named registers (appends to the lowercase version)
+Registers,"""*","The system clipboard register (selection clipboard, X11)"
+Registers,"""+",The system clipboard register (primary clipboard)
+Registers,""".",The last inserted text register
+Registers,"""%",The current file name register
+Registers,""":",The last Ex command register
+Registers,"""/",The last search pattern register
+Registers,"""_","The black hole register (deletes to here are gone forever, e.g. ""_dd)"
+Macros,q{a-z},Start recording a macro into register {a-z}
+Macros,q,Stop recording a macro (while recording)
+Macros,@{a-z},Execute the macro from register {a-z}
+Macros,@@,Repeat the last executed macro
+Macros,10@{a-z},Execute macro 'a' 10 times
+Macros,10@@,Execute the last macro 10 times
+Ex Commands (File),:w,Write (save) the current file
+Ex Commands (File),:w!,"Write (save) the current file, force overwrite"
+Ex Commands (File),:w {filename},Write to {filename} (Save As)
+Ex Commands (File),:.w {filename},Write current line to {filename}
+Ex Commands (File),:'a,'bw {filename},Write lines from mark 'a' to 'b' to {filename}
+Ex Commands (File),:q,Quit the current buffer (fails if unsaved)
+Ex Commands (File),:q!,Quit the current buffer (discard changes)
+Ex Commands (File),:wq,Write (save) and quit
+Ex Commands (File),:x,Write (if changed) and quit (same as :wq)
+Ex Commands (File),ZZ,(Normal Mode) Write (if changed) and quit
+Ex Commands (File),ZQ,(Normal Mode) Quit and discard changes
+Ex Commands (File),:qa,Quit all buffers (fails if any are unsaved)
+Ex Commands (File),:qa!,Quit all buffers (discard all changes)
+Ex Commands (File),:wqa,Write (save) and quit all buffers
+Ex Commands (File),:xa,Write (if changed) and quit all buffers
+Ex Commands (File),:e {filename},Edit {filename} in the current buffer
+Ex Commands (File),:e!,Reload the current file from disk (discard changes)
+Ex Commands (File),:enew,"Edit a new, unnamed buffer"
+Ex Commands (File),:f,Show current file name and status
+Ex Commands (File),:f {filename},Rename current file to {filename}
+Ex Commands (Buffers),:ls,List all open buffers
+Ex Commands (Buffers),:b {N},Go to buffer {N} (from :ls)
+Ex Commands (Buffers),:b {name},Go to buffer {name} (can use partial name)
+Ex Commands (Buffers),:bnext,Go to the next buffer in the list
+Ex Commands (Buffers),:bprev,Go to the previous buffer in the list
+Ex Commands (Buffers),:bfirst,Go to the first buffer in the list
+Ex Commands (Buffers),:blast,Go to the last buffer in the list
+Ex Commands (Buffers),:bd,Delete (close) the current buffer
+Ex Commands (Buffers),:%bd,Delete (close) all buffers
+Ex Commands (Buffers),:sp,Split the window horizontally (new window shows current buffer)
+Ex Commands (Buffers),:sp {filename},Split the window horizontally and open {filename}
+Ex Commands (Buffers),:vsp,Split the window vertically
+Ex Commands (Buffers),:vsp {filename},Split the window vertically and open {filename}
+Ex Commands (Buffers),:new,Split horizontally and create a new empty buffer
+Ex Commands (Buffers),:vnew,Split vertically and create a new empty buffer
+Ex Commands (Buffers),:close,Close the current window (or :q)
+Ex Commands (Buffers),:only,Close all *other* windows
+Ex Commands (Tabs),:tabnew,Open a new tab with an empty buffer
+Ex Commands (Tabs),:tabnew {filename},Open a new tab and edit {filename}
+Ex Commands (Tabs),:tabe {filename},Open {filename} in a new tab (tab edit)
+Ex Commands (Tabs),:tabc,Close the current tab (or :tabclose)
+Ex Commands (Tabs),:tabo,Close all *other* tabs (or :tabonly)
+Ex Commands (Tabs),:tabn,Go to the next tab (or :tabnext)
+Ex Commands (Tabs),:tabp,Go to the previous tab (or :tabprev)
+Ex Commands (Tabs),:tabm {N},Move current tab to position {N} (0-indexed)
+Ex Commands (Tabs),:tabs,List all tabs
+Tab Commands (Normal Mode),gt,Go to the next tab
+Tab Commands (Normal Mode),gT,Go to the previous tab
+Tab Commands (Normal Mode),{N}gt,Go to tab number {N} (1-indexed)
+Tab Commands (Normal Mode),:tabr,Go to the first tab
+Tab Commands (Normal Mode),:tabl,Go to the last tab
+Ex Commands (Windows),:wincmd h,Move cursor to the window on the left
+Ex Commands (Windows),:wincmd j,Move cursor to the window below
+Ex Commands (Windows),:wincmd k,Move cursor to the window above
+Ex Commands (Windows),:wincmd l,Move cursor to the window on the right
+Ex Commands (Windows),:wincmd w,Cycle to the next window
+Ex Commands (Windows),:wincmd p,Go to the previously active window
+Ex Commands (Windows),:wincmd =,Make all windows equal size
+Ex Commands (Windows),:wincmd _,Maximize current window's height
+Ex Commands (Windows),:wincmd |,Maximize current window's width
+Ex Commands (Windows),:wincmd H,Move the current window to the far left
+Ex Commands (Windows),:wincmd J,Move the current window to the very bottom
+Ex Commands (Windows),:wincmd K,Move the current window to the very top
+Ex Commands (Windows),:wincmd L,Move the current window to the far right
+Window Commands (Normal Mode),CTRL-W s,Split window horizontally (same as :sp)
+Window Commands (Normal Mode),CTRL-W v,Split window vertically (same as :vsp)
+Window Commands (Normal Mode),CTRL-W n,Create a new empty window (same as :new)
+Window Commands (Normal Mode),CTRL-W q,Quit current window (same as :q)
+Window Commands (Normal Mode),CTRL-W c,Close current window (same as :close)
+Window Commands (Normal Mode),CTRL-W o,Close all *other* windows (same as :only)
+Window Commands (Normal Mode),CTRL-W h,Move cursor to the window on the left
+Window Commands (Normal Mode),CTRL-W j,Move cursor to the window below
+Window Commands (Normal Mode),CTRL-W k,Move cursor to the window above
+Window Commands (Normal Mode),CTRL-W l,Move cursor to the window on the right
+Window Commands (Normal Mode),CTRL-W w,Cycle to the next window
+Window Commands (Normal Mode),CTRL-W W,Cycle to the previous window
+Window Commands (Normal Mode),CTRL-W p,Go to the previously active window
+Window Commands (Normal Mode),CTRL-W H,Move the current window to the far left
+Window Commands (Normal Mode),CTRL-W J,Move the current window to the very bottom
+Window Commands (Normal Mode),CTRL-W K,Move the current window to the very top
+Window Commands (Normal Mode),CTRL-W L,Move the current window to the far right
+Window Commands (Normal Mode),CTRL-W T,Move the current window to its own new tab
+Window Commands (Normal Mode),CTRL-W =,Make all windows equal size
+Window Commands (Normal Mode),CTRL-W _,Maximize current window's height
+Window Commands (Normal Mode),CTRL-W |,Maximize current window's width
+Window Commands (Normal Mode),CTRL-W +,Increase current window height by one line
+Window Commands (Normal Mode),CTRL-W -,Decrease current window height by one line
+Window Commands (Normal Mode),CTRL-W >,Increase current window width by one column
+Window Commands (Normal Mode),CTRL-W <,Decrease current window width by one column
+"Ex Commands (Shell & Misc)",:r {filename},Read (insert) the contents of {filename} below the cursor
+"Ex Commands (Shell & Misc)",:r !{cmd},Read (insert) the output of {cmd} below the cursor
+"Ex Commands (Shell & Misc)",:!{cmd},Execute external shell command {cmd}
+"Ex Commands (Shell & Misc)",:!!,Repeat the last :! command
+"Ex Commands (Shell & Misc)",:sh,Start a new shell session (type 'exit' to return)
+"Ex Commands (Shell & Misc)",:help {topic},Open the help documentation for {topic}
+"Ex Commands (Shell & Misc)",:helpgrep {pattern},Search all help files for {pattern}
+"Ex Commands (Shell & Misc)",:m {N},Move the current line to *after* line {N}
+"Ex Commands (Shell & Misc)",:m +{N},Move the current line {N} lines down
+"Ex Commands (Shell & Misc)",:m -{N},Move the current line {N-1} lines up
+"Ex Commands (Shell & Misc)",:co {N},Copy the current line to *after* line {N} (or :t)
+"Ex Commands (Shell & Misc)",:t {N},Copy the current line to *after* line {N} (or :co)
+"Ex Commands (Shell & Misc)",:d,Delete the current line
+"Ex Commands (Shell & Misc)",:'a,'bd,Delete lines from mark 'a' to 'b'
+"Ex Commands (Shell & Misc)",:g/pattern/d,Global command: delete all lines matching 'pattern'
+"Ex Commands (Shell & Misc)",:v/pattern/d,Global command: delete all lines *not* matching 'pattern'
+"Ex Commands (Shell & Misc)",:g/pattern/m {N},Global command: move all matching lines to after line {N}
+"Ex Commands (Shell & Misc)",:g/pattern/t {N},Global command: copy all matching lines to after line {N}
+"Ex Commands (Shell & Misc)",:g/pattern/y a,Global command: yank all matching lines into register 'a'
+"Ex Commands (Shell & Misc)",:g/pattern/y A,Global command: append all matching lines into register 'a'
+Ex Commands (Set Options),:set nu,Show line numbers
+Ex Commands (Set Options),:set nonu,Hide line numbers
+Ex Commands (Set Options),:set rnu,Show relative line numbers
+Ex Commands (Set Options),:set nornu,Hide relative line numbers
+Ex Commands (Set Options),:set list,"Show invisible characters (tabs, eol)"
+Ex Commands (Set Options),:set nolist,Hide invisible characters
+Ex Commands (Set Options),:set ic,Set 'ignorecase' for searches
+Ex Commands (Set Options),:set noic,Unset 'ignorecase' (searches are case-sensitive)
+Ex Commands (Set Options),:set scs,Set 'smartcase' (ignore case unless pattern has uppercase)
+Ex Commands (Set Options),:set hls,Set 'hlsearch' (highlight search results)
+Ex Commands (Set Options),:set nohls,"Unset 'hlsearch' (temporarily, same as :noh)"
+Ex Commands (Set Options),:set incsearch,Show search matches as you type
+Ex Commands (Set Options),:set paste,Enter paste mode (prevents auto-indent)
+Ex Commands (Set Options),:set nopaste,Exit paste mode
+Ex Commands (Set Options),:set ts=4,Set 'tabstop' to 4 spaces
+Ex Commands (Set Options),:set sw=4,Set 'shiftwidth' to 4 spaces
+Ex Commands (Set Options),:set et,Set 'expandtab' (use spaces instead of tabs)
+Ex Commands (Set Options),:set noet,Unset 'expandtab' (use tab characters)
+Ex Commands (Set Options),:set autoindent,Enable auto-indenting
+Ex Commands (Set Options),:set smartindent,Enable smarter auto-indenting for C-like languages
+Ex Commands (Set Options),:set cindent,Enable C-program auto-indenting
+Ex Commands (Set Options),:set wrap,Enable line wrapping
+Ex Commands (Set Options),:set nowrap,Disable line wrapping
+Ex Commands (Set Options),:set spell,Enable spell checking
+Ex Commands (Set Options),:set nospell,Disable spell checking
+Ex Commands (Set Options),:set syn=java,Set syntax highlighting to 'java'
+Ex Commands (Set Options),:syntax on,Turn on syntax highlighting
+Ex Commands (Set Options),:syntax off,Turn off syntax highlighting
+Ex Commands (Set Options),:set filetype=xml,Set the filetype to 'xml'
+Ex Commands (Set Options),:set all,Show all set options
+Ex Commands (Set Options),:set,Show all options that *differ* from their default
+Ex Commands (Set Options),:set {option}?,Show the current value of {option}
+Spell Checking (Normal Mode),]s,Go to the next misspelled word
+Spell Checking (Normal Mode),[s,Go to the previous misspelled word
+Spell Checking (Normal Mode),z=,Suggest corrections for the word under the cursor
+Spell Checking (Normal Mode),zg,Add the word under the cursor to the dictionary (good)
+Spell Checking (Normal Mode),zw,Mark the word under the cursor as misspelled (wrong)
+Spell Checking (Normal Mode),zug,Undo adding word to dictionary
+Misc (Normal Mode),ga,"Show the ASCII, hex, and octal value of the char under the cursor"
+Misc (Normal Mode),gf,Go to file: open the file path under the cursor
+Misc (Normal Mode),gF,"Go to file: open file path, plus jump to line number (e.g., file:5)"
+Misc (Normal Mode),CTRL-G,"Show current file name, status, and position"
+Misc (Normal Mode),g Ctrl-G,"Show file status, path, and cursor position (col, line, etc)"
+Misc (Normal Mode),CTRL-A,Increment the next number on the line
+Misc (Normal Mode),CTRL-X,Decrement the next number on the line
+Misc (Normal Mode),g&,Repeat the last :s substitution on all lines
+Misc (Normal Mode),&,Repeat the last :s substitution on the current line
+Misc (Normal Mode),K,"Look up the keyword under the cursor (via 'keywordprg', usually 'man')"
+Misc (Normal Mode),q:,Open the command-line history window
+Misc (Normal Mode),q/,Open the search history window
+Misc (Normal Mode),q?,Open the search history window (backward searches)
+Misc (Normal Mode),z.,Redraw screen with cursor line at center (same as zz)
+Misc (Normal Mode),z<Enter>,Redraw screen with cursor line at top (same as zt)
+Misc (Normal Mode),z-,Redraw screen with cursor line at bottom (same as zb)
+Misc (Normal Mode),:TOhtml,Convert the current buffer to an HTML file with syntax highlighting
+Misc (Normal Mode),:difft {file},Show a diff of the current buffer with {file} (diffthis)
+Misc (Normal Mode),:diffsplit {file},Open a new split in diff mode with {file}
+Misc (Normal Mode),dp,In diff mode Diff put: apply change from other buffer to this one
+Misc (Normal Mode),do,In diff mode Diff obtain: get change from other buffer
+Misc (Normal Mode),]c,In diff mode Jump to the next change
+Misc (Normal Mode),[c,In diff mode Jump to the previous change
+Misc (Normal Mode),:make,Run the 'make' command and parse errors
+Misc (Normal Mode),:cnext,Go to the next error in the quickfix list
+Misc (Normal Mode),:cprev,Go to the previous error in the quickfix list
+Misc (Normal Mode),:copen,Open the quickfix list window
+Misc (Normal Mode),:cclose,Close the quickfix list window
+Misc (Normal Mode),:lopen,Open the location list window (file-specific errors)
+Misc (Normal Mode),:lclose,Close the location list window
+Folding (Normal Mode),za,Toggle the fold under the cursor (open/close)
+Folding (Normal Mode),zA,Toggle the fold under the cursor recursively
+Folding (Normal Mode),zc,Close one fold under the cursor
+Folding (Normal Mode),zC,Close all folds under the cursor recursively
+Folding (Normal Mode),zo,Open one fold under the cursor
+Folding (Normal Mode),zO,Open all folds under the cursor recursively
+Folding (Normal Mode),zM,Close all folds in the file (More)
+Folding (Normal Mode),zR,Open all folds in the file (Reduce)
+Folding (Normal Mode),zd,Delete the fold under the cursor
+Folding (Normal Mode),zD,Delete all folds under the cursor recursively
+Folding (Normal Mode),zE,Eliminate all folds in the file
